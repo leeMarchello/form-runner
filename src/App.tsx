@@ -90,12 +90,7 @@ const primerFlowJson: FlowDefinition = {
 };
 
 export const App: React.FC = () => {
-  return (
-    <FlowRunner
-      flow={primerFlowJson}
-      submitPayment={(data) => submitPayment(data, { delayMs: 1000, forceOutcome: 'error' })}
-    />
-  );
+  return <FlowRunner flow={primerFlowJson} submitPayment={(data) => submitPayment(data, { delayMs: 1000 })} />;
 };
 
 export default App;
